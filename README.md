@@ -4,13 +4,17 @@
 
 A C# web application demonstrating server-rendered MVC, ASP.NET Identity, relational persistence and guest-response workflows.
 
+## How it works
+
+A host creates a party and records invitations. Guests can accept or decline, and the host can see their responses. An administrator can remove a party from active listings or restore it by changing its soft-delete flag.
+
 ## Features
 
 - Party creation, editing, detail views and administrator-restricted deletion.
 - Invitation management and guest responses.
 - Account authentication and role-restricted actions with ASP.NET Identity.
 - Razor views, model validation and EF Core migrations.
-- xUnit controller tests in a separate test project.
+- An xUnit regression test checks that soft-deleted parties are excluded from the listing.
 
 **Stack:** .NET 8 · C# · ASP.NET Core MVC · Razor · Entity Framework Core · SQLite · ASP.NET Identity · xUnit
 
